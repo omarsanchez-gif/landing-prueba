@@ -1,0 +1,128 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.menu-line,
+.menu-line::before,
+.menu-line::after {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  content: "";
+}
+
+.menu-line {
+  position: relative;
+}
+
+.menu-line::before,
+.menu-line::after {
+  position: absolute;
+  left: 0;
+}
+
+.menu-line::before {
+  top: -6px;
+}
+
+.menu-line::after {
+  top: 6px;
+}
+
+.hero-media {
+  background: #d8eee8;
+}
+
+.program-card,
+.benefit-item,
+.testimonial {
+  border: 1px solid rgba(19, 33, 31, 0.1);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(19, 33, 31, 0.08);
+}
+
+.program-card {
+  min-height: 260px;
+  padding: 24px;
+}
+
+.program-card span {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(15, 118, 110, 0.12);
+  color: #0f766e;
+  font-weight: 800;
+}
+
+.program-card h3 {
+  margin-top: 28px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.program-card p,
+.benefit-item span {
+  margin-top: 12px;
+  color: rgba(19, 33, 31, 0.68);
+  line-height: 1.7;
+}
+
+.benefit-item {
+  padding: 22px;
+}
+
+.benefit-item strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.testimonial {
+  padding: 26px;
+}
+
+.testimonial blockquote {
+  color: rgba(19, 33, 31, 0.78);
+  font-size: 1.03rem;
+  line-height: 1.8;
+}
+
+.testimonial figcaption {
+  margin-top: 20px;
+  color: #0f766e;
+  font-weight: 800;
+}
+
+label span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid rgba(19, 33, 31, 0.16);
+  border-radius: 8px;
+  padding: 13px 14px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}

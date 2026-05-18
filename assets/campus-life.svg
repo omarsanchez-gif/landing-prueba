@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Estudiantes en campus moderno</title>
+  <desc id="desc">Ilustracion de estudiantes colaborando frente a un edificio universitario moderno.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9f3ed"/>
+      <stop offset="1" stop-color="#fff7df"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e9fffb"/>
+      <stop offset="1" stop-color="#78c8bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1000" fill="url(#sky)"/>
+  <circle cx="735" cy="150" r="86" fill="#fbbf24" opacity=".9"/>
+  <path d="M90 820h720v110H90z" fill="#0f766e"/>
+  <path d="M155 245h590v545H155z" fill="#f8fffd"/>
+  <path d="M185 285h530v82H185z" fill="#13211f"/>
+  <path d="M220 405h120v110H220zm160 0h120v110H380zm160 0h120v110H540zM220 555h120v110H220zm160 0h120v110H380zm160 0h120v110H540z" fill="url(#glass)" stroke="#0f766e" stroke-width="8"/>
+  <path d="M115 790h670v45H115z" fill="#f97316"/>
+  <path d="M110 235 450 80l340 155z" fill="#0f766e"/>
+  <path d="M395 735h110v100H395z" fill="#13211f"/>
+  <circle cx="294" cy="721" r="46" fill="#f8c7a1"/>
+  <path d="M225 792c20-56 118-56 139 0v43H225z" fill="#f97316"/>
+  <path d="M254 704c22-45 82-28 89 14-32 7-63 3-89-14z" fill="#13211f"/>
+  <circle cx="590" cy="720" r="46" fill="#d09b72"/>
+  <path d="M522 792c20-56 118-56 138 0v43H522z" fill="#0f766e"/>
+  <path d="M546 699c37-38 92-11 91 38-35-5-64-17-91-38z" fill="#13211f"/>
+  <rect x="350" y="760" width="200" height="118" rx="16" fill="#ffffff" stroke="#13211f" stroke-width="8"/>
+  <path d="M388 805h124" stroke="#0f766e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M388 840h76" stroke="#f97316" stroke-width="14" stroke-linecap="round"/>
+</svg>

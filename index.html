@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Universidad Nova Campus: carreras modernas en tecnologia, creatividad y negocios con modalidad flexible y enfoque profesional."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <title>Universidad Nova Campus | Oferta educativa moderna</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#13211f",
+              brand: "#0f766e",
+              coral: "#f97316",
+              mist: "#f5fbf8",
+              gold: "#fbbf24"
+            },
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "Segoe UI", "Arial", "sans-serif"]
+            },
+            boxShadow: {
+              soft: "0 18px 60px rgba(19, 33, 31, 0.12)"
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-mist text-ink antialiased">
+    <header class="sticky top-0 z-50 border-b border-ink/10 bg-white/90 backdrop-blur">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Principal">
+        <a href="#inicio" class="flex items-center gap-3 font-extrabold tracking-normal text-ink">
+          <span class="grid h-10 w-10 place-items-center rounded bg-brand text-white">NC</span>
+          <span>Universidad Nova Campus</span>
+        </a>
+        <button
+          id="menuButton"
+          class="inline-flex h-10 w-10 items-center justify-center rounded border border-ink/15 text-ink md:hidden"
+          type="button"
+          aria-controls="mobileMenu"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="menu-line"></span>
+        </button>
+        <div class="hidden items-center gap-8 text-sm font-semibold text-ink/75 md:flex">
+          <a class="hover:text-brand" href="#oferta">Oferta</a>
+          <a class="hover:text-brand" href="#beneficios">Beneficios</a>
+          <a class="hover:text-brand" href="#testimonios">Testimonios</a>
+          <a class="rounded bg-brand px-5 py-3 text-white shadow-sm hover:bg-ink" href="#contacto">Solicitar informacion</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="hidden border-t border-ink/10 bg-white px-4 py-4 md:hidden">
+        <div class="mx-auto grid max-w-7xl gap-3 text-sm font-semibold">
+          <a class="rounded px-3 py-3 hover:bg-mist" href="#oferta">Oferta educativa</a>
+          <a class="rounded px-3 py-3 hover:bg-mist" href="#beneficios">Beneficios</a>
+          <a class="rounded px-3 py-3 hover:bg-mist" href="#testimonios">Testimonios</a>
+          <a class="rounded bg-brand px-3 py-3 text-center text-white" href="#contacto">Solicitar informacion</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="relative overflow-hidden bg-white">
+        <div class="mx-auto grid min-h-[calc(100vh-73px)] max-w-7xl items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-[1.04fr_0.96fr] lg:px-8 lg:py-20">
+          <div class="max-w-2xl">
+            <p class="mb-5 inline-flex rounded-full bg-brand/10 px-4 py-2 text-sm font-bold text-brand">
+              Inscripciones abiertas 2026
+            </p>
+            <h1 class="max-w-3xl text-4xl font-extrabold leading-tight tracking-normal text-ink sm:text-5xl lg:text-6xl">
+              Forma tu futuro en una universidad creada para el mundo digital.
+            </h1>
+            <p class="mt-6 text-lg leading-8 text-ink/70">
+              Estudia carreras con alta demanda, laboratorios modernos, docentes certificados y acompanamiento profesional desde el primer semestre.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a class="rounded bg-brand px-6 py-4 text-center font-bold text-white shadow-soft hover:bg-ink" href="#oferta">
+                Ver carreras
+              </a>
+              <a class="rounded border border-ink/15 px-6 py-4 text-center font-bold text-ink hover:border-brand hover:text-brand" href="#contacto">
+                Hablar con admisiones
+              </a>
+            </div>
+            <div class="mt-10 grid grid-cols-3 gap-4 border-t border-ink/10 pt-8">
+              <div>
+                <strong class="block text-2xl font-extrabold text-brand">4</strong>
+                <span class="text-sm text-ink/65">programas</span>
+              </div>
+              <div>
+                <strong class="block text-2xl font-extrabold text-brand">92%</strong>
+                <span class="text-sm text-ink/65">empleabilidad</span>
+              </div>
+              <div>
+                <strong class="block text-2xl font-extrabold text-brand">24/7</strong>
+                <span class="text-sm text-ink/65">campus digital</span>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <img
+              class="hero-media h-[430px] w-full rounded object-cover shadow-soft sm:h-[560px]"
+              src="assets/campus-life.svg"
+              alt="Estudiantes colaborando en un campus universitario moderno"
+            />
+            <div class="absolute bottom-5 left-5 right-5 rounded bg-white/92 p-5 shadow-soft backdrop-blur">
+              <p class="text-sm font-bold uppercase text-coral">Experiencia Nova</p>
+              <p class="mt-1 text-xl font-extrabold">Aprendizaje practico con proyectos reales.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="oferta" class="py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-sm font-extrabold uppercase text-coral">Oferta educativa</p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-normal sm:text-4xl">Programas disenados para carreras con futuro.</h2>
+          </div>
+          <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            <article class="program-card">
+              <span>IS</span>
+              <h3>Ingenieria en Sistemas</h3>
+              <p>Desarrolla software, arquitectura cloud y soluciones tecnologicas para empresas digitales.</p>
+            </article>
+            <article class="program-card">
+              <span>CS</span>
+              <h3>Ciberseguridad</h3>
+              <p>Aprende defensa, analisis de riesgos, monitoreo y respuesta ante incidentes.</p>
+            </article>
+            <article class="program-card">
+              <span>MD</span>
+              <h3>Marketing Digital</h3>
+              <p>Domina estrategia, contenido, pauta, datos y crecimiento para marcas modernas.</p>
+            </article>
+            <article class="program-card">
+              <span>DM</span>
+              <h3>Diseno Multimedia</h3>
+              <p>Crea experiencias visuales, motion graphics, interfaces y piezas interactivas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+          <div>
+            <p class="text-sm font-extrabold uppercase text-coral">Beneficios</p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-normal sm:text-4xl">Una ruta academica clara, flexible y conectada con la industria.</h2>
+            <p class="mt-5 text-lg leading-8 text-ink/70">
+              Nova Campus combina clases practicas, mentoria profesional y espacios de aprendizaje preparados para que avances con confianza.
+            </p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="benefit-item"><strong>Docentes certificados</strong><span>Profesionales activos que ensenan desde la practica.</span></div>
+            <div class="benefit-item"><strong>Laboratorios modernos</strong><span>Ambientes para prototipar, investigar y crear.</span></div>
+            <div class="benefit-item"><strong>Modalidad flexible</strong><span>Horarios hibridos para estudiar sin detener tu vida.</span></div>
+            <div class="benefit-item"><strong>Bolsa de trabajo</strong><span>Vinculacion con empresas, practicas y asesorias.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonios" class="py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <div class="max-w-3xl">
+              <p class="text-sm font-extrabold uppercase text-coral">Testimonios</p>
+              <h2 class="mt-3 text-3xl font-extrabold tracking-normal sm:text-4xl">Historias que empiezan en el aula y crecen en la industria.</h2>
+            </div>
+          </div>
+          <div class="mt-10 grid gap-5 lg:grid-cols-3">
+            <figure class="testimonial">
+              <blockquote>"En Nova Campus pase de aprender fundamentos a presentar proyectos frente a empresas reales."</blockquote>
+              <figcaption>Ana Torres, Sistemas</figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>"La modalidad flexible me permitio estudiar ciberseguridad mientras trabajaba medio tiempo."</blockquote>
+              <figcaption>Diego Molina, Ciberseguridad</figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>"Los talleres de portafolio fueron clave para conseguir mis primeras entrevistas."</blockquote>
+              <figcaption>Camila Ruiz, Diseno Multimedia</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="bg-ink py-16 text-white sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+          <div>
+            <p class="text-sm font-extrabold uppercase text-gold">Admisiones</p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-normal sm:text-4xl">Solicita informacion y conoce tu plan de ingreso.</h2>
+            <p class="mt-5 text-lg leading-8 text-white/72">
+              Este formulario es visual. Un asesor ficticio de Nova Campus revisaria tus intereses y te orientaria sobre becas, horarios y modalidades.
+            </p>
+          </div>
+          <form class="grid gap-4 rounded bg-white p-5 text-ink shadow-soft sm:p-7" aria-label="Formulario visual de contacto">
+            <label>
+              <span>Nombre completo</span>
+              <input type="text" placeholder="Tu nombre" />
+            </label>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label>
+                <span>Correo</span>
+                <input type="email" placeholder="correo@ejemplo.com" />
+              </label>
+              <label>
+                <span>Telefono</span>
+                <input type="tel" placeholder="(999) 000 0000" />
+              </label>
+            </div>
+            <label>
+              <span>Programa de interes</span>
+              <select>
+                <option>Ingenieria en Sistemas</option>
+                <option>Ciberseguridad</option>
+                <option>Marketing Digital</option>
+                <option>Diseno Multimedia</option>
+              </select>
+            </label>
+            <label>
+              <span>Mensaje</span>
+              <textarea rows="4" placeholder="Cuentanos que quieres estudiar"></textarea>
+            </label>
+            <button type="button" class="rounded bg-coral px-6 py-4 font-extrabold text-white hover:bg-brand">
+              Enviar solicitud
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-white py-10">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 px-4 text-sm text-ink/70 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+        <p class="font-bold text-ink">Universidad Nova Campus</p>
+        <p>Landing page estatica ficticia creada con HTML, Tailwind CSS y JavaScript basico.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
